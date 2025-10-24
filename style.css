@@ -1,0 +1,18 @@
+#img{
+    position: absolute;
+    background-image: url(image/91946599-happy-woman-calling-on-phone-standing-on-street-portrait-of-beautiful-smiling-female-in-stylish-clot.jpg);
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+}
+#col{
+    position: absolute;
+    height: 100%;
+    background-size: cover;
+  background-color: rgba(0, 128, 0, 0.6);
+    width: 100%;
+    top: 0%;
+    left: 0%;
+}
